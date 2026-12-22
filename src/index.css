@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/source-serif-4/400.css";
+@import "@fontsource/source-serif-4/500.css";
+@import "@fontsource/source-serif-4/600.css";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-canvas: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-ink: #14181f;
+  --color-muted: #5e6772;
+  --color-line: #e2e5ea;
+  --color-line-strong: #c9ced6;
+  --color-nav: #12171e;
+  --color-prussian: #1b4f86;
+  --color-prussian-soft: #eef3f8;
+  --color-crimson: #9f1d1d;
+  --color-amber: #8a4b08;
+  --color-ok: #1c6b45;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+textarea,
+a {
+  font: inherit;
+}
+
+::selection {
+  background: #d9e4f0;
+}
+
+.claim-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #c9ced6 transparent;
+}
